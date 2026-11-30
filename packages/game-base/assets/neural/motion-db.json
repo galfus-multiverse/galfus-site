@@ -1,0 +1,161 @@
+{
+  "version": 2,
+  "fps": 30.0,
+  "numFrames": 473,
+  "numJoints": 65,
+  "featureDim": 6,
+  "hipsJointIndex": 0,
+  "leftFootJointIndex": 3,
+  "rightFootJointIndex": 8,
+  "jointNames": [
+    "hips",
+    "leftUpperLeg",
+    "leftLowerLeg",
+    "leftFoot",
+    "leftToe",
+    "leftToeEnd",
+    "rightUpperLeg",
+    "rightLowerLeg",
+    "rightFoot",
+    "rightToe",
+    "rightToeEnd",
+    "spine",
+    "spine1",
+    "spine2",
+    "leftShoulder",
+    "leftUpperArm",
+    "leftLowerArm",
+    "leftHand",
+    "leftIndex1",
+    "leftIndex2",
+    "leftIndex3",
+    "leftIndex4",
+    "leftMiddle1",
+    "leftMiddle2",
+    "leftMiddle3",
+    "leftMiddle4",
+    "leftPinky1",
+    "leftPinky2",
+    "leftPinky3",
+    "leftPinky4",
+    "leftRing1",
+    "leftRing2",
+    "leftRing3",
+    "leftRing4",
+    "leftThumb1",
+    "leftThumb2",
+    "leftThumb3",
+    "leftThumb4",
+    "neck",
+    "head",
+    "headTopEnd",
+    "rightShoulder",
+    "rightUpperArm",
+    "rightLowerArm",
+    "rightHand",
+    "rightIndex1",
+    "rightIndex2",
+    "rightIndex3",
+    "rightIndex4",
+    "rightMiddle1",
+    "rightMiddle2",
+    "rightMiddle3",
+    "rightMiddle4",
+    "rightPinky1",
+    "rightPinky2",
+    "rightPinky3",
+    "rightPinky4",
+    "rightRing1",
+    "rightRing2",
+    "rightRing3",
+    "rightRing4",
+    "rightThumb1",
+    "rightThumb2",
+    "rightThumb3",
+    "rightThumb4"
+  ],
+  "clips": [
+    {
+      "name": "Standing Idle",
+      "startFrame": 0,
+      "frameCount": 251,
+      "loop": true
+    },
+    {
+      "name": "Walking",
+      "startFrame": 251,
+      "frameCount": 32,
+      "loop": true
+    },
+    {
+      "name": "Slow Run",
+      "startFrame": 283,
+      "frameCount": 23,
+      "loop": true
+    },
+    {
+      "name": "Fast Run",
+      "startFrame": 306,
+      "frameCount": 17,
+      "loop": true
+    },
+    {
+      "name": "Walking Backwards",
+      "startFrame": 323,
+      "frameCount": 30,
+      "loop": true
+    },
+    {
+      "name": "Running Backward",
+      "startFrame": 353,
+      "frameCount": 20,
+      "loop": true
+    },
+    {
+      "name": "Left Strafe Walk",
+      "startFrame": 373,
+      "frameCount": 29,
+      "loop": true
+    },
+    {
+      "name": "Left Strafe",
+      "startFrame": 402,
+      "frameCount": 21,
+      "loop": true
+    },
+    {
+      "name": "Right Strafe Walk",
+      "startFrame": 423,
+      "frameCount": 29,
+      "loop": true
+    },
+    {
+      "name": "Right Strafe",
+      "startFrame": 452,
+      "frameCount": 21,
+      "loop": true
+    }
+  ],
+  "layout": {
+    "features": {
+      "byteOffset": 0,
+      "length": 2838
+    },
+    "hipsPos": {
+      "byteOffset": 11352,
+      "length": 1419
+    },
+    "jointQuats": {
+      "byteOffset": 17028,
+      "length": 122980
+    },
+    "rootVel": {
+      "byteOffset": 508948,
+      "length": 1419
+    },
+    "footContacts": {
+      "byteOffset": 514624,
+      "length": 946
+    }
+  }
+}

@@ -7,6 +7,7 @@
   ],
   "scripts": {
     "dev": "bun --bun run -F '*' dev",
+    "dev:game": "bun run -F '@galfus/game' dev:local",
     "build": "bun run -F '*' build",
     "db:local:check": "bun run -F '@galfus/data-manager' local:check",
     "db:local:sync": "bun run -F '@galfus/data-manager' local:sync",

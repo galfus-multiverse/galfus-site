@@ -10,3 +10,4 @@ node_modules
 static/
 build/
 .svelte-kit/
+packages/game-base/assets/

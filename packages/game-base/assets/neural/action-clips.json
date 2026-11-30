@@ -1,0 +1,219 @@
+{
+  "version": 2,
+  "fps": 30.0,
+  "numFrames": 700,
+  "numJoints": 65,
+  "hipsJointIndex": 0,
+  "jointNames": [
+    "hips",
+    "leftUpperLeg",
+    "leftLowerLeg",
+    "leftFoot",
+    "leftToe",
+    "leftToeEnd",
+    "rightUpperLeg",
+    "rightLowerLeg",
+    "rightFoot",
+    "rightToe",
+    "rightToeEnd",
+    "spine",
+    "spine1",
+    "spine2",
+    "leftShoulder",
+    "leftUpperArm",
+    "leftLowerArm",
+    "leftHand",
+    "leftIndex1",
+    "leftIndex2",
+    "leftIndex3",
+    "leftIndex4",
+    "leftMiddle1",
+    "leftMiddle2",
+    "leftMiddle3",
+    "leftMiddle4",
+    "leftPinky1",
+    "leftPinky2",
+    "leftPinky3",
+    "leftPinky4",
+    "leftRing1",
+    "leftRing2",
+    "leftRing3",
+    "leftRing4",
+    "leftThumb1",
+    "leftThumb2",
+    "leftThumb3",
+    "leftThumb4",
+    "neck",
+    "head",
+    "headTopEnd",
+    "rightShoulder",
+    "rightUpperArm",
+    "rightLowerArm",
+    "rightHand",
+    "rightIndex1",
+    "rightIndex2",
+    "rightIndex3",
+    "rightIndex4",
+    "rightMiddle1",
+    "rightMiddle2",
+    "rightMiddle3",
+    "rightMiddle4",
+    "rightPinky1",
+    "rightPinky2",
+    "rightPinky3",
+    "rightPinky4",
+    "rightRing1",
+    "rightRing2",
+    "rightRing3",
+    "rightRing4",
+    "rightThumb1",
+    "rightThumb2",
+    "rightThumb3",
+    "rightThumb4"
+  ],
+  "clips": [
+    {
+      "name": "Jumping",
+      "startFrame": 0,
+      "frameCount": 15,
+      "duration": 0.46666666865348816,
+      "loop": false
+    },
+    {
+      "name": "Running Jump",
+      "startFrame": 15,
+      "frameCount": 20,
+      "duration": 0.6333333253860474,
+      "loop": false
+    },
+    {
+      "name": "Big Jump",
+      "startFrame": 35,
+      "frameCount": 32,
+      "duration": 1.0333333015441895,
+      "loop": false
+    },
+    {
+      "name": "Falling Idle",
+      "startFrame": 67,
+      "frameCount": 23,
+      "duration": 0.7333333492279053,
+      "loop": true
+    },
+    {
+      "name": "Falling To Landing",
+      "startFrame": 90,
+      "frameCount": 22,
+      "duration": 0.699999988079071,
+      "loop": false
+    },
+    {
+      "name": "Falling To Roll",
+      "startFrame": 112,
+      "frameCount": 50,
+      "duration": 1.6333333253860474,
+      "loop": false
+    },
+    {
+      "name": "Hard Landing",
+      "startFrame": 162,
+      "frameCount": 57,
+      "duration": 1.8666666746139526,
+      "loop": false
+    },
+    {
+      "name": "Wall Hanging Idle",
+      "startFrame": 219,
+      "frameCount": 72,
+      "duration": 2.366666555404663,
+      "loop": true
+    },
+    {
+      "name": "Braced Wall Hang Hop Left",
+      "startFrame": 291,
+      "frameCount": 47,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "Braced Wall Hang Hop Right",
+      "startFrame": 338,
+      "frameCount": 47,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "Idle To Braced Wall Hang",
+      "startFrame": 385,
+      "frameCount": 40,
+      "duration": 1.2999999523162842,
+      "loop": false
+    },
+    {
+      "name": "Jumping To Wall Hanging",
+      "startFrame": 425,
+      "frameCount": 47,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "Braced Hang To Crouch",
+      "startFrame": 472,
+      "frameCount": 36,
+      "duration": 1.1666666269302368,
+      "loop": false
+    },
+    {
+      "name": "Sprinting Forward Roll",
+      "startFrame": 508,
+      "frameCount": 37,
+      "duration": 1.2000000476837158,
+      "loop": false
+    },
+    {
+      "name": "Stand To Roll",
+      "startFrame": 545,
+      "frameCount": 40,
+      "duration": 1.2999999523162842,
+      "loop": false
+    },
+    {
+      "name": "Standing Dodge Left",
+      "startFrame": 585,
+      "frameCount": 31,
+      "duration": 1.0,
+      "loop": false
+    },
+    {
+      "name": "Standing Dodge Right",
+      "startFrame": 616,
+      "frameCount": 31,
+      "duration": 1.0,
+      "loop": false
+    },
+    {
+      "name": "Standing Dodge Backward",
+      "startFrame": 647,
+      "frameCount": 51,
+      "duration": 1.6666666269302368,
+      "loop": false
+    },
+    {
+      "name": "Climb Base Pose",
+      "startFrame": 698,
+      "frameCount": 2,
+      "duration": 0.03333333333333333,
+      "loop": true
+    }
+  ],
+  "layout": {
+    "hipsPos": {
+      "byteOffset": 0,
+      "length": 2100
+    },
+    "jointQuats": {
+      "byteOffset": 8400,
+      "length": 182000
+    }
+  }
+}

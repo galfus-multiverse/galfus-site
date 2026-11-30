@@ -76,9 +76,27 @@
         "xterm-addon-fit": "^0.8.0",
       },
     },
+    "apps/game": {
+      "name": "@galfus/game",
+      "version": "0.1.0",
+      "dependencies": {
+        "@galfus/engine": "^0.35.1",
+        "@galfus/game-base": "workspace:*",
+        "@galfus/transport-bun": "^0.35.1",
+      },
+      "devDependencies": {
+        "@types/bun": "^1.4.2",
+        "typescript": "^6.0.3",
+      },
+    },
     "apps/main": {
       "name": "@galfus/main",
       "version": "0.0.1",
+      "dependencies": {
+        "@galfus/engine": "^0.35.1",
+        "@galfus/game-base": "workspace:*",
+        "@galfus/transport-browser": "^0.35.1",
+      },
       "devDependencies": {
         "@codemirror/language": "^6.12.4",
         "@codemirror/legacy-modes": "^6.5.4",
@@ -204,6 +222,19 @@
         "vitest": "^5.0.3",
       },
     },
+    "packages/game-base": {
+      "name": "@galfus/game-base",
+      "version": "0.1.0",
+      "dependencies": {
+        "@galfus/engine": "^0.35.1",
+        "@galfus/gltf-loader": "^0.35.1",
+        "@galfus/ui": "^0.35.1",
+      },
+      "devDependencies": {
+        "@types/bun": "^1.4.2",
+        "typescript": "^6.0.3",
+      },
+    },
     "packages/i18n": {
       "name": "@galfus/i18n",
       "version": "0.0.1",
@@ -217,6 +248,10 @@
   },
   "packages": {
     "@antfu/install-pkg": ["@antfu/install-pkg@2.1.0", "", { "dependencies": { "package-manager-detector": "^1.8.0", "tinyexec": "^1.3.1" } }, "sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw=="],
+
+    "@clack/core": ["@clack/core@1.6.0", "", { "dependencies": { "fast-string-width": "^3.0.2", "fast-wrap-ansi": "^0.2.0", "sisteransi": "^2.0.0" } }, "sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA=="],
+
+    "@clack/prompts": ["@clack/prompts@1.9.0", "", { "dependencies": { "@clack/core": "1.6.0", "fast-string-width": "^3.0.2", "fast-wrap-ansi": "^0.2.0", "sisteransi": "^2.0.0" } }, "sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ=="],
 
     "@codemirror/autocomplete": ["@codemirror/autocomplete@6.20.3", "", { "dependencies": { "@codemirror/language": "^6.0.0", "@codemirror/state": "^6.0.0", "@codemirror/view": "^6.17.0", "@lezer/common": "^1.0.0" } }, "sha512-tlosUqb+3BbxCxZdu4tKeRghPFC+QM7q4X5YhKV2eCmPG+1r2F3f4AaSz5sCrFqUtX4Jh20VFTKecl16MgiV9g=="],
 
@@ -266,9 +301,27 @@
 
     "@galfus/email-utils": ["@galfus/email-utils@workspace:packages/email-utils"],
 
+    "@galfus/engine": ["@galfus/engine@0.35.1", "", { "dependencies": { "@clack/prompts": "^1.8.1", "@galfus/transport-types": "^0.35.1", "commander": "^15.0.0" }, "bin": { "galfus-engine": "bin/galfus-engine.js" } }, "sha512-nWK/RmZpVAFSGF0M9wDfrg2QQYeN0qwttHkFVg5Uc8989Fjareyk4BoORSHNbZxKDFeUF9cWxcwthzRNj298QA=="],
+
+    "@galfus/game": ["@galfus/game@workspace:apps/game"],
+
+    "@galfus/game-base": ["@galfus/game-base@workspace:packages/game-base"],
+
+    "@galfus/gltf-loader": ["@galfus/gltf-loader@0.35.1", "", { "dependencies": { "@galfus/engine": "^0.35.1", "@galfus/model-loader-types": "^0.35.1", "fflate": "^0.8.3" } }, "sha512-25mPS+de+NP4hSgWqGlQpYOH22Ls2Zqkad4XIDdi3i7LTgNzFtt9EGS63jUEY/RanZfX83jB+bo7yhFwKaZCqQ=="],
+
     "@galfus/i18n": ["@galfus/i18n@workspace:packages/i18n"],
 
     "@galfus/main": ["@galfus/main@workspace:apps/main"],
+
+    "@galfus/model-loader-types": ["@galfus/model-loader-types@0.35.1", "", {}, "sha512-k+78rYkRQzTn82t4c0hQLWW8ZDcqSvtLHF4muuagYFFnKoWFSetXeBDNTg97MPZ7R38xSSU3Ie25+Imw7Rc2Gw=="],
+
+    "@galfus/transport-browser": ["@galfus/transport-browser@0.35.1", "", { "dependencies": { "@galfus/transport-types": "^0.35.1" } }, "sha512-tVSR+PsA3MTswzXN/7xkAqgX8qm8rYvZ7FDU+KNX35lT7rra+Er7sQahzLOh8kGub73UyHyU5jJwceWErzTS0Q=="],
+
+    "@galfus/transport-bun": ["@galfus/transport-bun@0.35.1", "", { "dependencies": { "@galfus/transport-types": "^0.35.1" } }, "sha512-Agul43pr1QLOcwsm3XsbpGZ5QLrODYwhIQ7yTzJUGTSpAlB0UI2sGRcAVuqgAutj93HAxH8Tv4VX9oOCu6h+GQ=="],
+
+    "@galfus/transport-types": ["@galfus/transport-types@0.35.1", "", {}, "sha512-RCrCVSx2wCE4BjA7YlOUW2J3bl/WxIAFifpDruDpvLaprhVeZZkTA2ikDuDnrjgxmX3UmmOkO2LYxz3ieq9/Zg=="],
+
+    "@galfus/ui": ["@galfus/ui@0.35.1", "", { "dependencies": { "@galfus/engine": "^0.35.1", "@galfus/transport-types": "^0.35.1", "unicode-segmenter": "0.17.3" } }, "sha512-5CkonTy6tzDoredjrTjPC/Xik2u6o60xE8MluPSDpmEiyqulX+pFR939v9qbMzWsP6hr+oVWZsveV4TJdrTU5w=="],
 
     "@hexagon/base64": ["@hexagon/base64@1.1.28", "", {}, "sha512-lhqDEAvWixy3bZ+UOYbPwUbBkwBq5C1LAJ/xPC8Oi+lL54oyakv/npbA0aU2hgCsx/1NUd4IBvV03+aUBWxerw=="],
 
@@ -518,7 +571,7 @@
 
     "comma-separated-tokens": ["comma-separated-tokens@2.0.3", "", {}, "sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg=="],
 
-    "commander": ["commander@11.1.0", "", {}, "sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ=="],
+    "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
 
     "cookie": ["cookie@0.6.0", "", {}, "sha512-U71cyTamuh1CRNCfpGY6to28lxvNwPG4Guz/EVjgf3Jmzv0vlDp1atT9eS5dDjMYHucpHbWns6Lwf3BKz6svdw=="],
 
@@ -579,6 +632,12 @@
     "extend-shallow": ["extend-shallow@2.0.1", "", { "dependencies": { "is-extendable": "^0.1.0" } }, "sha512-zCnTtlxNoAiDc3gqY2aYAWFx7XWWiasuF2K8Me5WbN8otHKTUKBwjPtNpRs/rbUZm7KxWAaNj7P1a/p52GbVug=="],
 
     "fast-sha256": ["fast-sha256@1.3.0", "", {}, "sha512-n11RGP/lrWEFI/bWdygLxhI+pVeo1ZYIVwvvPkW7azl/rOy+F3HYRZ2K5zeE9mmkhQppyv9sQFx0JM9UabnpPQ=="],
+
+    "fast-string-truncated-width": ["fast-string-truncated-width@3.0.3", "", {}, "sha512-0jjjIEL6+0jag3l2XWWizO64/aZVtpiGE3t0Zgqxv0DPuxiMjvB3M24fCyhZUO4KomJQPj3LTSUnDP3GpdwC0g=="],
+
+    "fast-string-width": ["fast-string-width@3.0.2", "", { "dependencies": { "fast-string-truncated-width": "^3.0.2" } }, "sha512-gX8LrtNEI5hq8DVUfRQMbr5lpaS4nMIWV+7XEbXk2b8kiQIizgnlr12B4dA3ZEx3308ze0O4Q1R+cHts8kyUJg=="],
+
+    "fast-wrap-ansi": ["fast-wrap-ansi@0.2.2", "", { "dependencies": { "fast-string-width": "^3.0.2" } }, "sha512-7F2Fl+TjRSenLqlU3UjSH0iyqopqoZIu7eZVpEirP2g1GtWa2G/ecEmBdgz31+Mxr+ELclgg6sokpSFIQiZ02Q=="],
 
     "fdir": ["fdir@6.5.0", "", { "peerDependencies": { "picomatch": "^3 || ^4" }, "optionalPeers": ["picomatch"] }, "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="],
 
@@ -760,6 +819,8 @@
 
     "sirv": ["sirv@3.0.2", "", { "dependencies": { "@polka/url": "^1.0.0-next.24", "mrmime": "^2.0.0", "totalist": "^3.0.0" } }, "sha512-2wcC/oGxHis/BoHkkPwldgiPSYcpZK3JU28WoMVv55yHJgcZ8rlXvuG9iZggz+sU1d4bRgIGASwyWqjxu3FM0g=="],
 
+    "sisteransi": ["sisteransi@2.0.0", "", {}, "sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg=="],
+
     "source-map-js": ["source-map-js@1.2.2", "", {}, "sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw=="],
 
     "space-separated-tokens": ["space-separated-tokens@2.0.2", "", {}, "sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q=="],
@@ -819,6 +880,8 @@
     "ulid": ["ulid@3.0.2", "", { "bin": { "ulid": "dist/cli.js" } }, "sha512-yu26mwteFYzBAot7KVMqFGCVpsF6g8wXfJzQUHvu1no3+rRRSFcSV2nKeYvNPLD2J4b08jYBDhHUjeH0ygIl9w=="],
 
     "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+
+    "unicode-segmenter": ["unicode-segmenter@0.17.3", "", {}, "sha512-hKZwqBjJDmqNrq1+LjDxck1qLzJFcLLJM2Xq92ORRHOuau6GSHeELmn+uyk6zNH1CK9mogrUJGP9WJCJUQXMAw=="],
 
     "unist-util-is": ["unist-util-is@6.0.1", "", { "dependencies": { "@types/unist": "^3.0.0" } }, "sha512-LsiILbtBETkDz8I9p1dQ0uyRUWuaQzd/cuEeS1hoRSyW5E5XGmTzlwY1OrNzzakGowI9Dr/I8HVaw4hTtnxy8g=="],
 
@@ -897,6 +960,8 @@
     "shiki/@shikijs/langs": ["@shikijs/langs@4.5.0", "", { "dependencies": { "@shikijs/types": "4.5.0" } }, "sha512-wwBTqwduXSz0X4v9Qa2EWeFaYJEw1clCncWjoRNQRbVDu3SPRTRWucnouYapKj3b8Q+sk/41Vbc4B5c8nuYzLA=="],
 
     "shiki/@shikijs/themes": ["@shikijs/themes@4.5.0", "", { "dependencies": { "@shikijs/types": "4.5.0" } }, "sha512-zGb87H3UBbpuI4yoh5UguB1XbU+2BDU3kflM7UfZ+Cy2hWo9lBtqjSVK20gmLY6ukYl040hAypGXMgud9vul8Q=="],
+
+    "svgo/commander": ["commander@11.1.0", "", {}, "sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ=="],
 
     "tsyringe/tslib": ["tslib@1.14.1", "", {}, "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg=="],
 

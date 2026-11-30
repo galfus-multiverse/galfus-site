@@ -1,0 +1,23 @@
+{
+  "name": "@galfus/game-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "normalize:char": "python3 scripts/normalize-character.py",
+    "build:motion": "python3 scripts/build-motion-assets.py",
+    "train:motion-nn": "python3 scripts/train-motion-nn.py"
+  },
+  "dependencies": {
+    "@galfus/engine": "^0.35.1",
+    "@galfus/gltf-loader": "^0.35.1",
+    "@galfus/ui": "^0.35.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "typescript": "^6.0.3"
+  }
+}

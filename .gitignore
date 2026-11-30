@@ -22,3 +22,8 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Game raw assets & Python bytecode
+raw-assets/
+__pycache__/
+*.pyc
